@@ -32,6 +32,7 @@
 html { -webkit-text-size-adjust: 100%; scroll-padding-top: 5rem; }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 400 1.0625rem/1.6 var(--body); text-rendering: optimizeLegibility; }
 img { display: block; max-width: 100%; height: auto; }
+[hidden] { display: none !important; }
 a { color: inherit; }
 h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.15; letter-spacing: -0.01em; text-wrap: balance; margin: 0; }
 h2 { font-size: clamp(1.35rem, 2.6vw, 2.1rem); }
@@ -149,6 +150,7 @@ button { font: inherit; color: inherit; cursor: pointer; touch-action: manipulat
 .plot__svg { width: 100%; height: auto; display: block; }
 .plot__grid { stroke: #e3e4e2; stroke-width: 1; }
 .plot__set { animation: plot-in .5s var(--ease); }
+.plot__set[hidden] { display: none; }
 @keyframes plot-in { from { opacity: 0; transform: translateY(8px); } }
 .plot__subject { fill: var(--ink); }
 .plot__subject--box { fill: var(--ink); }
