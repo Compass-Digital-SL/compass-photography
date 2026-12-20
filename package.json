@@ -1,0 +1,9 @@
+{
+  "name": "compass-photography",
+  "private": true,
+  "description": "HALFSTOP, a fictional Colombo photography studio: a Compass Digital concept landing page",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}

@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HALFSTOP | Colombo photography studio, a concept</title>
+<meta name="description" content="HALFSTOP is a fictional Colombo photography studio for weddings, portraits, products and events, built as a Compass Digital portfolio concept.">
+<link rel="canonical" href="https://compass-photography.vercel.app/">
+<meta name="theme-color" content="#e6e7e5">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://compass-photography.vercel.app/">
+<meta property="og:title" content="HALFSTOP, a Colombo photography studio lit one light at a time">
+<meta property="og:description" content="Take the seat and watch the studio light up for you. A fictional photography studio, built as a Compass Digital portfolio concept.">
+<meta property="og:image" content="https://images.pexels.com/photos/7383648/pexels-photo-7383648.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200&amp;h=630&amp;fit=crop">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/krona-one-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://images.pexels.com" crossorigin>
+<link rel="stylesheet" href="style.css?v=1">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"WebSite","name":"HALFSTOP","url":"https://compass-photography.vercel.app/"},
+ {"@type":"Organization","name":"HALFSTOP","url":"https://compass-photography.vercel.app/","description":"HALFSTOP is a fictional photography studio in Colombo, Sri Lanka, made as a portfolio concept by Compass Digital. It is not a real business."}
+]}
+</script>
+<script>
+(function () {
+  var d = document.documentElement; d.classList.add('js');
+  try {
+    var rm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var c = document.createElement('canvas');
+    var gl = c.getContext('webgl2') || c.getContext('webgl');
+    var low = (navigator.hardwareConcurrency || 8) <= 2;
+    if (gl && !rm && !low) {
+      d.classList.add('is-3d');
+      setTimeout(function () { if (!window.__halfstopReady) d.classList.remove('is-3d'); }, 12000);
+    }
+  } catch (e) {}
+})();
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="plate" aria-label="Site">
+  <a class="plate__brand" href="#top" translate="no" aria-label="HALFSTOP, back to the top">HALFSTOP</a>
+  <div class="plate__counter" aria-hidden="true"><span class="plate__window"><span class="plate__digits" id="counter">00</span></span><span class="plate__of">/09</span></div>
+  <button class="plate__lever" id="lever" type="button" aria-expanded="false" aria-controls="strip" aria-label="Open the frame list">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 7V2.5h7"/></svg>
+  </button>
+  <a class="plate__book" href="#book">Book a shoot</a>
+</header>
+
+<nav class="strip" id="strip" aria-label="Frames" hidden>
+  <ol class="strip__frames">
+    <li><a href="#top" data-frame="0"><span class="strip__no">00</span><span class="strip__name">Lights off</span></a></li>
+    <li><a href="#ch-1" data-frame="1"><span class="strip__no">01</span><span class="strip__name">Your seat</span></a></li>
+    <li><a href="#ch-2" data-frame="2"><span class="strip__no">02</span><span class="strip__name">Key light</span></a></li>
+    <li><a href="#ch-3" data-frame="3"><span class="strip__no">03</span><span class="strip__name">Fill</span></a></li>
+    <li><a href="#ch-4" data-frame="4"><span class="strip__no">04</span><span class="strip__name">Rim</span></a></li>
+    <li><a href="#ch-5" data-frame="5"><span class="strip__no">05</span><span class="strip__name">Backdrop</span></a></li>
+    <li><a href="#ch-6" data-frame="6"><span class="strip__no">06</span><span class="strip__name">Shutter</span></a></li>
+    <li><a href="#shoots" data-frame="7"><span class="strip__no">07</span><span class="strip__name">Shoots</span></a></li>
+    <li><a href="#prints" data-frame="8"><span class="strip__no">08</span><span class="strip__name">Prints</span></a></li>
+    <li><a href="#book" data-frame="9"><span class="strip__no">09</span><span class="strip__name">Book</span></a></li>
+  </ol>
+</nav>
+
+<main id="main">
+  <section class="story" id="story" aria-label="The studio, lit one light at a time">
+    <div class="stage" id="stage">
+      <canvas class="stage__canvas" id="studio" aria-hidden="true"></canvas>
+      <div class="stage__flash" id="flash" aria-hidden="true"></div>
+
+      <div class="hero" id="top">
+        <div class="hero__copy">
+          <h1 class="hero__title">A photography studio in Colombo, lit one light at a time</h1>
+          <p class="hero__lead">Weddings, portraits, products and events. Scroll, take the seat, and we switch the studio on for you.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#book">Book a shoot</a>
+            <a class="btn btn--quiet" href="#prints">See the prints</a>
+          </div>
+          <p class="hero__hint" aria-hidden="true">Scroll to switch the lights on</p>
+        </div>
+        <figure class="hero__still">
+          <img src="https://images.pexels.com/photos/7383648/pexels-photo-7383648.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" srcset="https://images.pexels.com/photos/7383648/pexels-photo-7383648.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800 800w, https://images.pexels.com/photos/7383648/pexels-photo-7383648.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600 1600w" sizes="(min-width: 900px) 45vw, 100vw" width="1200" height="1800" alt="An empty photography studio with softboxes on stands in front of a white paper backdrop" fetchpriority="high">
+        </figure>
+      </div>
+
+      <div class="chapters">
+        <article class="ch" id="ch-1" data-ch="1" aria-labelledby="ch-1-h">
+          <div class="ch__panel">
+            <p class="ch__frame" aria-hidden="true">01 · lamp only</p>
+            <h2 id="ch-1-h">The stool is set for you</h2>
+            <p>The studio is dark except for one warm lamp. Sit, settle, talk to us. Nothing starts until you are ready.</p>
+          </div>
+          <figure class="ch__photo" data-exp="1/60 · f/2.8 · ISO 800">
+            <img src="https://images.pexels.com/photos/9396404/pexels-photo-9396404.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" srcset="https://images.pexels.com/photos/9396404/pexels-photo-9396404.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800 800w, https://images.pexels.com/photos/9396404/pexels-photo-9396404.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600 1600w" sizes="100vw" width="1600" height="2400" loading="lazy" alt="A rattan stool beside a softbox in a bright studio with a tall window">
+          </figure>
+        </article>
+
+        <article class="ch" id="ch-2" data-ch="2" aria-labelledby="ch-2-h">
+          <div class="ch__panel">
+            <p class="ch__frame" aria-hidden="true">02 · key light</p>
+            <h2 id="ch-2-h">A big softbox on your left does most of the work</h2>
+            <p>One large, soft source shapes your face and keeps the shadows gentle. It is the light every portrait starts from.</p>
+          </div>
+          <figure class="ch__photo" data-exp="1/160 · f/8 · ISO 100">
+            <img src="https://images.pexels.com/photos/10811922/pexels-photo-10811922.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" srcset="https://images.pexels.com/photos/10811922/pexels-photo-10811922.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800 800w, https://images.pexels.com/photos/10811922/pexels-photo-10811922.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600 1600w" sizes="100vw" width="1600" height="2400" loading="lazy" alt="A woman seated in a studio between two large softboxes">
+          </figure>
+        </article>
+
+        <article class="ch" id="ch-3" data-ch="3" aria-labelledby="ch-3-h">
+          <div class="ch__panel">
+            <p class="ch__frame" aria-hidden="true">03 · fill</p>
+            <h2 id="ch-3-h">A white reflector lifts the shadow side</h2>
+            <p>Bounce from the right opens up the other cheek, the jewellery and the folds of a saree, so nothing you care about falls into black.</p>
+          </div>
+          <figure class="ch__photo" data-exp="1/160 · f/8 · ISO 100">
+            <img src="https://images.pexels.com/photos/11563688/pexels-photo-11563688.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" srcset="https://images.pexels.com/photos/11563688/pexels-photo-11563688.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800 800w, https://images.pexels.com/photos/11563688/pexels-photo-11563688.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600 1600w" sizes="100vw" width="1600" height="2397" loading="lazy" alt="A Sri Lankan bride in a white Kandyan saree and gold jewellery, softly lit indoors">
+          </figure>
+        </article>
+
+        <article class="ch" id="ch-4" data-ch="4" aria-labelledby="ch-4-h">
+          <div class="ch__panel">
+            <p class="ch__frame" aria-hidden="true">04 · rim</p>
+            <h2 id="ch-4-h">A strip light behind you draws your outline</h2>
+            <p>A thin bright edge along hair and shoulders separates you from the paper and gives the frame its depth.</p>
+          </div>
+          <figure class="ch__photo" data-exp="1/200 · f/8 · ISO 100">
+            <img src="https://images.pexels.com/photos/39190711/pexels-photo-39190711.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" srcset="https://images.pexels.com/photos/39190711/pexels-photo-39190711.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800 800w, https://images.pexels.com/photos/39190711/pexels-photo-39190711.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600 1600w" sizes="100vw" width="1600" height="900" loading="lazy" alt="A photographer photographing a seated man in a white studio between a strobe and a softbox">
+          </figure>
+        </article>
+
+        <article class="ch" id="ch-5" data-ch="5" aria-labelledby="ch-5-h">
+          <div class="ch__panel">
+            <p class="ch__frame" aria-hidden="true">05 · backdrop</p>
+            <h2 id="ch-5-h">One light paints the paper the colour you choose</h2>
+            <p>A small head on the floor washes the backdrop. Clip a colour gel in front of it and plain grey turns into the colour of your brand, your outfit or your mood.</p>
+          </div>
+          <figure class="ch__photo" data-exp="1/200 · f/11 · ISO 100">
+            <img src="https://images.pexels.com/photos/8752411/pexels-photo-8752411.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" srcset="https://images.pexels.com/photos/8752411/pexels-photo-8752411.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800 800w, https://images.pexels.com/photos/8752411/pexels-photo-8752411.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600 1600w" sizes="100vw" width="1600" height="1067" loading="lazy" alt="A vase of bright flowers on a small table lit by two softboxes">
+          </figure>
+        </article>
+
+        <article class="ch" id="ch-6" data-ch="6" aria-labelledby="ch-6-h">
+          <div class="ch__panel">
+            <p class="ch__frame" aria-hidden="true">06 · shutter</p>
+            <h2 id="ch-6-h">Everything fires at once, for 1/200 of a second</h2>
+            <p>Four lights, one press. That instant is the frame we retouch, print and hand to you.</p>
+          </div>
+          <figure class="ch__photo" data-exp="1/200 · f/8 · ISO 100">
+            <img src="https://images.pexels.com/photos/17094508/pexels-photo-17094508.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" srcset="https://images.pexels.com/photos/17094508/pexels-photo-17094508.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800 800w, https://images.pexels.com/photos/17094508/pexels-photo-17094508.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600 1600w" sizes="100vw" width="1600" height="1067" loading="lazy" alt="A photographer at work with a camera beside a softbox in a studio">
+          </figure>
+        </article>
+      </div>
+
+      <div class="vf" id="vf" aria-hidden="true">
+        <div class="vf__lines"><span></span><span></span><span></span><span></span></div>
+        <div class="vf__focus"></div>
+        <p class="vf__exp" id="vf-exp"></p>
+      </div>
+      <p class="stage__note" id="stage-note">Move the pointer to look around the set</p>
+    </div>
+  </section>
+
+  <section class="shoots" id="shoots" aria-labelledby="shoots-h">
+    <div class="wrap shoots__grid">
+      <div class="shoots__intro">
+        <h2 id="shoots-h">Four kinds of shoot, each with its own light</h2>
+        <p>Pick one to see how we would set it up. The drawing is the lighting plot we sketch before every booking.</p>
+        <div class="shoots__tabs" role="tablist" aria-label="Kinds of shoot">
+          <button role="tab" id="tab-wedding" aria-controls="panel-wedding" aria-selected="true" data-plot="wedding">Weddings</button>
+          <button role="tab" id="tab-portrait" aria-controls="panel-portrait" aria-selected="false" tabindex="-1" data-plot="portrait">Portraits</button>
+          <button role="tab" id="tab-product" aria-controls="panel-product" aria-selected="false" tabindex="-1" data-plot="product">Products</button>
+          <button role="tab" id="tab-event" aria-controls="panel-event" aria-selected="false" tabindex="-1" data-plot="event">Events</button>
+        </div>
+      </div>
+
+      <div class="plot" aria-hidden="true">
+        <svg class="plot__svg" id="plot" viewBox="0 0 400 400">
+          <defs>
+            <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" class="plot__grid"/></pattern>
+          </defs>
+          <rect width="400" height="400" fill="url(#grid)"/>
+          <g class="plot__set" data-set="wedding">
+            <rect x="40" y="60" width="14" height="180" class="plot__window"/>
+            <text x="64" y="54" class="plot__label">window</text>
+            <path d="M60 150 L190 180" class="plot__ray"/>
+            <circle cx="200" cy="190" r="16" class="plot__subject"/><circle cx="236" cy="196" r="16" class="plot__subject"/>
+            <path d="M300 130 a60 60 0 0 1 0 120" class="plot__reflector"/>
+            <text x="316" y="196" class="plot__label">bounce</text>
+            <path d="M218 330 l-14 26 h28 z" class="plot__camera"/>
+            <text x="244" y="352" class="plot__label">85 mm</text>
+          </g>
+          <g class="plot__set" data-set="portrait" hidden>
+            <path d="M120 40 H320" class="plot__paper"/><text x="330" y="44" class="plot__label">paper</text>
+            <path d="M196 92 a16 16 0 0 1 16 0 v10 h-16 z" class="plot__lightsmall"/>
+            <polygon points="70,120 98,108 124,120 132,148 120,174 92,182 66,170 58,144" class="plot__light"/>
+            <text x="40" y="206" class="plot__label">octa key</text>
+            <path d="M120 150 L192 196" class="plot__ray"/>
+            <circle cx="204" cy="204" r="16" class="plot__subject"/>
+            <path d="M300 160 a56 56 0 0 1 0 100" class="plot__reflector"/>
+            <text x="314" y="214" class="plot__label">fill</text>
+            <rect x="270" y="92" width="14" height="52" class="plot__light" transform="rotate(30 277 118)"/>
+            <text x="296" y="104" class="plot__label">rim</text>
+            <path d="M204 330 l-14 26 h28 z" class="plot__camera"/>
+          </g>
+          <g class="plot__set" data-set="product" hidden>
+            <rect x="150" y="160" width="100" height="70" class="plot__table"/>
+            <text x="156" y="152" class="plot__label">table</text>
+            <rect x="80" y="150" width="16" height="96" class="plot__light"/>
+            <rect x="304" y="150" width="16" height="96" class="plot__light"/>
+            <path d="M120 100 H280" class="plot__scrim"/><text x="166" y="92" class="plot__label">scrim overhead</text>
+            <rect x="188" y="182" width="24" height="26" class="plot__subject plot__subject--box"/>
+            <path d="M200 330 l-14 26 h28 z" class="plot__camera"/>
+            <text x="226" y="352" class="plot__label">tethered</text>
+          </g>
+          <g class="plot__set" data-set="event" hidden>
+            <rect x="40" y="40" width="320" height="250" class="plot__room"/>
+            <text x="48" y="32" class="plot__label">hall</text>
+            <circle cx="130" cy="140" r="12" class="plot__subject"/><circle cx="170" cy="120" r="12" class="plot__subject"/>
+            <circle cx="250" cy="150" r="12" class="plot__subject"/><circle cx="280" cy="200" r="12" class="plot__subject"/>
+            <path d="M90 270 C 150 220, 230 240, 310 260" class="plot__path"/>
+            <path d="M200 236 l-14 26 h28 z" class="plot__camera"/>
+            <path d="M200 236 L200 60" class="plot__ray"/><text x="208" y="70" class="plot__label">flash bounced off the ceiling</text>
+          </g>
+        </svg>
+      </div>
+
+      <div class="shoots__panels">
+        <div class="shoots__panel" role="tabpanel" id="panel-wedding" aria-labelledby="tab-wedding">
+          <h3>Weddings and homecomings</h3>
+          <p>We work with the light the venue gives us, add one bounce for faces, and stay out of the way of the poruwa.</p>
+          <ul class="shoots__list" data-sample>
+            <li>Getting ready, ceremony, family groups and the evening</li>
+            <li>Two photographers on the day</li>
+            <li>An edited online gallery and a printed album</li>
+          </ul>
+        </div>
+        <div class="shoots__panel" role="tabpanel" id="panel-portrait" aria-labelledby="tab-portrait" hidden>
+          <h3>Portraits in the studio</h3>
+          <p>Profile pictures, family sittings, graduation and maternity portraits under the four lights you just watched switch on.</p>
+          <ul class="shoots__list" data-sample>
+            <li>A one-hour sitting with up to three outfit changes</li>
+            <li>Backdrop colour of your choice</li>
+            <li>Retouched files ready for print and for screens</li>
+          </ul>
+        </div>
+        <div class="shoots__panel" role="tabpanel" id="panel-product" aria-labelledby="tab-product" hidden>
+          <h3>Products for shops and menus</h3>
+          <p>Clean white-background packshots for online stores, plus styled photographs for menus and social posts.</p>
+          <ul class="shoots__list" data-sample>
+            <li>White background and styled sets in one session</li>
+            <li>Colour-checked against your real product</li>
+            <li>Files sized for Daraz, Shopify and Instagram</li>
+          </ul>
+        </div>
+        <div class="shoots__panel" role="tabpanel" id="panel-event" aria-labelledby="tab-event" hidden>
+          <h3>Events, launches and award nights</h3>
+          <p>One camera that moves through the room with a flash bounced off the ceiling, so speeches and handshakes look natural.</p>
+          <ul class="shoots__list" data-sample>
+            <li>Stage, guests and the details you name in advance</li>
+            <li>A first set of photographs the same night</li>
+            <li>The full set within the week</li>
+          </ul>
+        </div>
+        <p class="notice">Concept studio: these packages are sample wording for a fictional business. No prices are given and nothing here is an offer.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="prints" id="prints" aria-labelledby="prints-h">
+    <div class="wrap">
+      <h2 id="prints-h">Past shoots, pegged up to dry</h2>
+      <p class="prints__lead">Tap a print to look closer.</p>
+    </div>
+    <div class="line line--a" data-line="a">
+      <span class="line__cord" aria-hidden="true"></span>
+      <ul class="line__prints">
+        <li><button class="print" type="button" data-full="11207445" data-w="3648" data-h="5472"><img src="https://images.pexels.com/photos/11207445/pexels-photo-11207445.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600" width="600" height="900" loading="lazy" alt="Newlyweds in traditional dress posing in a green garden"></button></li>
+        <li><button class="print" type="button" data-full="6490259" data-w="4888" data-h="3259"><img src="https://images.pexels.com/photos/6490259/pexels-photo-6490259.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" width="800" height="533" loading="lazy" alt="A mother setting traditional Kandyan jewellery on a bride before the ceremony"></button></li>
+        <li><button class="print" type="button" data-full="6490258" data-w="3265" data-h="4887"><img src="https://images.pexels.com/photos/6490258/pexels-photo-6490258.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600" width="600" height="898" loading="lazy" alt="A Kandyan drummer and dancers performing at a wedding"></button></li>
+        <li><button class="print" type="button" data-full="18151834" data-w="6240" data-h="4160"><img src="https://images.pexels.com/photos/18151834/pexels-photo-18151834.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" width="800" height="533" loading="lazy" alt="A couple in traditional wedding dress against lush green leaves"></button></li>
+      </ul>
+    </div>
+    <div class="line line--b" data-line="b">
+      <span class="line__cord" aria-hidden="true"></span>
+      <ul class="line__prints">
+        <li><button class="print" type="button" data-full="9812641" data-w="6240" data-h="4160"><img src="https://images.pexels.com/photos/9812641/pexels-photo-9812641.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" width="800" height="533" loading="lazy" alt="A bride, groom and their families in bright clothes on a lawn"></button></li>
+        <li><button class="print" type="button" data-full="39222684" data-w="5695" data-h="8542"><img src="https://images.pexels.com/photos/39222684/pexels-photo-39222684.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600" width="600" height="900" loading="lazy" alt="A photographer focusing a camera at an indoor event"></button></li>
+        <li><button class="print" type="button" data-full="7383648" data-w="4000" data-h="6000"><img src="https://images.pexels.com/photos/7383648/pexels-photo-7383648.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600" width="600" height="900" loading="lazy" alt="The studio set with softboxes and a white backdrop, ready for a sitting"></button></li>
+      </ul>
+    </div>
+    <div class="wrap"><p class="notice">Concept gallery: free stock photographs from Pexels, credited in CREDITS.md. They are not the work of a real studio and the people shown are not our clients.</p></div>
+    <dialog class="viewer" id="viewer" aria-label="Print viewer">
+      <form method="dialog"><button class="viewer__close" aria-label="Close the print">Close</button></form>
+      <img id="viewer-img" src="" alt="" width="1200" height="800">
+    </dialog>
+  </section>
+
+  <section class="book" id="book" aria-labelledby="book-h">
+    <div class="wrap">
+      <h2 id="book-h">Book a shoot on our instant camera</h2>
+      <p class="book__lead">Turn the dial, pick a day, press the shutter. A print comes out with your request on it, ready to send to us on WhatsApp or by email. Nothing is booked or paid until we reply.</p>
+    </div>
+    <form class="wrap book__grid" id="book-form" novalidate>
+      <div class="cam">
+        <div class="cam__body">
+          <fieldset class="dial">
+            <legend class="dial__legend">Mode dial: kind of shoot</legend>
+            <div class="dial__disc" id="dial-disc">
+              <label class="dial__opt" style="--i:0"><input type="radio" name="shoot" value="Wedding" checked><span>Wedding</span></label>
+              <label class="dial__opt" style="--i:1"><input type="radio" name="shoot" value="Portrait"><span>Portrait</span></label>
+              <label class="dial__opt" style="--i:2"><input type="radio" name="shoot" value="Product"><span>Product</span></label>
+              <label class="dial__opt" style="--i:3"><input type="radio" name="shoot" value="Event"><span>Event</span></label>
+              <label class="dial__opt" style="--i:4"><input type="radio" name="shoot" value="Family"><span>Family</span></label>
+            </div>
+            <span class="dial__mark" aria-hidden="true"></span>
+          </fieldset>
+          <div class="cam__flashwin" aria-hidden="true"></div>
+          <div class="cam__lens" aria-hidden="true"><span></span></div>
+          <button class="cam__mode" type="button" id="turn-dial">Mode <strong id="mode-readout">Wedding</strong><span class="cam__turn">Turn the dial</span></button>
+          <button class="cam__shutter" type="submit" id="shutter"><span class="cam__shutter-label">Press the shutter</span></button>
+          <div class="cam__slot" aria-hidden="true"></div>
+        </div>
+        <div class="printout" id="printout" aria-live="polite">
+          <div class="printout__paper" id="printout-paper" hidden>
+            <div class="printout__image"><svg viewBox="0 0 120 80" aria-hidden="true" id="printout-plot"></svg></div>
+            <pre class="printout__text" id="printout-text"></pre>
+            <p class="printout__note">Request only. Nothing is booked until we reply.</p>
+            <div class="printout__send">
+              <a class="btn btn--primary" id="send-wa" href="#" rel="noopener" target="_blank">Send on WhatsApp</a>
+              <a class="btn btn--quiet" id="send-mail" href="#">Send by email</a>
+              <button class="btn btn--text" type="button" id="reshoot">Change the request</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="back">
+        <p class="back__screen-title" aria-hidden="true">Back screen</p>
+        <fieldset class="back__group">
+          <legend>Day</legend>
+          <div class="days" id="days" role="group" aria-label="Pick a day in the next six weeks"></div>
+          <p class="field-error" id="err-day" hidden>Pick a day for the shoot.</p>
+        </fieldset>
+        <fieldset class="back__group chips">
+          <legend>Time of day</legend>
+          <label><input type="radio" name="time" value="Morning" checked><span>Morning</span></label>
+          <label><input type="radio" name="time" value="Afternoon"><span>Afternoon</span></label>
+          <label><input type="radio" name="time" value="Evening"><span>Evening</span></label>
+        </fieldset>
+        <fieldset class="back__group chips">
+          <legend>Where</legend>
+          <label><input type="radio" name="where" value="In the studio" checked><span>In the studio</span></label>
+          <label><input type="radio" name="where" value="On location"><span>On location</span></label>
+        </fieldset>
+        <div class="back__group back__row">
+          <div class="stepper">
+            <span class="stepper__label" id="people-label">People in front of the camera</span>
+            <div class="stepper__ctrl">
+              <button type="button" data-step="-1" aria-label="One person fewer">−</button>
+              <output id="people" aria-labelledby="people-label" aria-live="polite">1</output>
+              <button type="button" data-step="1" aria-label="One person more">+</button>
+            </div>
+          </div>
+          <label class="field field--grow" id="place-field" hidden>
+            <span>Place</span>
+            <input type="text" name="place" autocomplete="off" placeholder="Hotel, home or venue…">
+          </label>
+        </div>
+        <div class="back__group back__row">
+          <label class="field field--grow">
+            <span>Your name</span>
+            <input type="text" name="name" autocomplete="name" required placeholder="Your name…">
+            <span class="field-error" id="err-name" hidden>Add your name so we know who to reply to.</span>
+          </label>
+          <label class="field field--grow">
+            <span>WhatsApp or phone</span>
+            <input type="tel" name="phone" autocomplete="tel" inputmode="tel" required placeholder="07X XXX XXXX…">
+            <span class="field-error" id="err-phone" hidden>Add a number we can reply to.</span>
+          </label>
+        </div>
+        <label class="field back__group">
+          <span>Anything we should know</span>
+          <textarea name="note" rows="3" placeholder="Outfits, colours, a shot you have in mind…"></textarea>
+        </label>
+      </div>
+    </form>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__grid">
+    <div>
+      <p class="foot__brand" translate="no">HALFSTOP</p>
+      <p class="foot__concept">HALFSTOP is a fictional photography studio, made as a portfolio concept by Compass Digital. It is not a real business; requests sent from this page reach Compass Digital.</p>
+    </div>
+    <div class="foot__contact">
+      <p class="foot__label">Contact</p>
+      <p id="contact-lines"></p>
+    </div>
+    <div>
+      <p class="foot__label">Photographs</p>
+      <p>Free stock photographs from <a href="https://www.pexels.com/">Pexels</a>; photographer credits in the project's CREDITS.md.</p>
+      <p>Site by <a href="https://compassdigital.space/">Compass Digital</a>.</p>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="script.js?v=1"></script>
+</body>
+</html>
